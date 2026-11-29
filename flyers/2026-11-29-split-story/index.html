@@ -16,9 +16,19 @@
   #bas { position: absolute; left: 0; top: 860px; width: 1080px; height: 1060px; overflow: hidden; }
   #bas video { position: absolute; left: 0; top: -840px; width: 1080px; height: 1920px; object-fit: cover; }
   #couture { position: absolute; left: 0; right: 0; top: 856px; height: 8px; background: #140A08; }
-  .lab { position: absolute; left: 0; right: 0; top: 820px; display: flex; justify-content: center; }
-  .lab span { display: inline-flex; align-items: center; gap: 14px; font-family: "Anton", sans-serif; font-size: 44px; letter-spacing: 2px; color: #140A08; background: #F2B544; padding: 12px 30px; border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
-  .lab em { font-style: normal; color: #8E1B2E; }
+  /* Banner in the owner's reference style: black brush band, gold edges, tilted italic type, pin + flame */
+  .ban { position: absolute; left: -60px; right: -60px; top: 730px; height: 270px; z-index: 5; }
+  .ban-in { position: absolute; inset: 0; transform: rotate(-3deg); }
+  .brush { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .glow { position: absolute; top: 18px; width: 220px; height: 60px; opacity: .7; background: radial-gradient(ellipse, rgba(255,226,150,.95), rgba(242,181,68,.25) 45%, transparent 70%); mix-blend-mode: screen; }
+  .glow.g1 { left: 40px; } .glow.g2 { right: 60px; top: 196px; }
+  .ban-txt { position: absolute; left: 0; right: 0; top: 50px; display: flex; justify-content: center; align-items: center; gap: 18px; }
+  .pin { width: 82px; height: 112px; flex: none; filter: drop-shadow(0 6px 10px rgba(0,0,0,.6)); }
+  .lines { font-family: "Anton", sans-serif; color: #FFF6EA; transform: skewX(-9deg); text-shadow: 0 4px 0 rgba(0,0,0,.55), 0 10px 24px rgba(0,0,0,.6); line-height: .98; }
+  .lines .a { font-size: 82px; letter-spacing: .5px; }
+  .lines .b { font-size: 82px; letter-spacing: .5px; padding-left: 26px; }
+  .gold { background: linear-gradient(180deg, #FFE7A6 0%, #F2B544 45%, #C88A1C 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 4px 0 rgba(0,0,0,.55)); }
+  .emo { font-family: "Noto Color Emoji", sans-serif; font-size: 70px; display: inline-block; transform: skewX(9deg); margin-left: 10px; text-shadow: none; }
 </style>
 </head>
 <body>
@@ -26,15 +36,58 @@
     <div data-hf-id="hf-p3p3" id="haut"><img data-color-grading="{&quot;preset&quot;:&quot;warm-daylight&quot;,&quot;intensity&quot;:0.5,&quot;adjust&quot;:{&quot;exposure&quot;:0.06,&quot;contrast&quot;:0.07,&quot;highlights&quot;:-0.06,&quot;shadows&quot;:0.08,&quot;whites&quot;:0,&quot;blacks&quot;:0,&quot;temperature&quot;:0.18,&quot;tint&quot;:0,&quot;vibrance&quot;:0.06,&quot;saturation&quot;:0.08},&quot;details&quot;:{&quot;vignette&quot;:0,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-pp1u" id="photo" class="clip" src="assets/groupe.jpg" data-start="0" data-duration="15" data-track-index="0" alt="The crew in front of the van at Sagrada Família"></div>
     <div data-hf-id="hf-3lbt" id="bas"><video data-color-grading="{&quot;preset&quot;:&quot;night-lift&quot;,&quot;intensity&quot;:0.8,&quot;adjust&quot;:{&quot;exposure&quot;:0.15,&quot;contrast&quot;:0.08,&quot;highlights&quot;:-0.18,&quot;shadows&quot;:0.15,&quot;whites&quot;:0,&quot;blacks&quot;:-0.08,&quot;temperature&quot;:0.12,&quot;tint&quot;:0,&quot;vibrance&quot;:0.06,&quot;saturation&quot;:0.04},&quot;details&quot;:{&quot;vignette&quot;:0.12,&quot;vignetteMidpoint&quot;:0.5,&quot;vignetteRoundness&quot;:0,&quot;vignetteFeather&quot;:0.65,&quot;grain&quot;:0.1,&quot;grainSize&quot;:0.25,&quot;grainRoughness&quot;:0.5},&quot;effects&quot;:{&quot;blur&quot;:0,&quot;pixelate&quot;:0,&quot;chromaBleed&quot;:0,&quot;tapeDamage&quot;:0,&quot;tapeTracking&quot;:0,&quot;tapeNoise&quot;:1,&quot;tapeSpeed&quot;:0.5,&quot;filmArtifacts&quot;:0,&quot;halftone&quot;:0,&quot;halftoneSize&quot;:0,&quot;twoInkPrint&quot;:0,&quot;twoInkPrintSize&quot;:0,&quot;ascii&quot;:0,&quot;asciiSize&quot;:0.06578947368421052,&quot;asciiInvert&quot;:0,&quot;asciiStyle&quot;:0,&quot;asciiColor&quot;:1,&quot;asciiRotation&quot;:0,&quot;dither&quot;:0,&quot;ditherSize&quot;:0,&quot;bloom&quot;:0,&quot;bloomRadius&quot;:8,&quot;monoScreen&quot;:0,&quot;monoScreenSize&quot;:0,&quot;monoScreenAngle&quot;:0,&quot;monoScreenSpread&quot;:0,&quot;monoScreenShape&quot;:0,&quot;monoScreenInvert&quot;:0,&quot;scanlines&quot;:0,&quot;scanlineCount&quot;:0,&quot;scanlineSoftness&quot;:0,&quot;chromaticAberration&quot;:0,&quot;chromaticAngle&quot;:0,&quot;crtCurvature&quot;:0,&quot;digitalGlitch&quot;:0,&quot;digitalGlitchColorSplit&quot;:0,&quot;digitalGlitchLineTear&quot;:0,&quot;digitalGlitchPixelate&quot;:0,&quot;digitalGlitchBlockAmount&quot;:0,&quot;digitalGlitchBlockDisplacement&quot;:0,&quot;digitalGlitchBlockOpacity&quot;:0,&quot;digitalGlitchSpeed&quot;:0,&quot;engraving&quot;:0,&quot;engravingSpacing&quot;:0.4117647058823529,&quot;engravingMinThickness&quot;:0.2,&quot;engravingMaxThickness&quot;:0.4571428571428572,&quot;engravingAngle&quot;:0.25,&quot;engravingContrast&quot;:0.4666666666666667,&quot;engravingSharpness&quot;:0.59,&quot;engravingWave&quot;:0.2,&quot;engravingWaveFrequency&quot;:0.2222222222222222,&quot;crosshatch&quot;:0,&quot;crosshatchSpacing&quot;:0.28,&quot;crosshatchThickness&quot;:0.25,&quot;crosshatchAngle&quot;:0.25,&quot;crosshatchContrast&quot;:0.3333333333333333,&quot;crosshatchEdges&quot;:0.5,&quot;crosshatchLineWeight&quot;:0,&quot;crosshatchWave&quot;:0.33,&quot;crosshatchWaveFrequency&quot;:0.2222222222222222,&quot;kuwahara&quot;:0,&quot;kuwaharaRadius&quot;:0.14285714285714285,&quot;kuwaharaSharpness&quot;:0.3125,&quot;kuwaharaSaturation&quot;:0.5},&quot;lut&quot;:null,&quot;colorSpace&quot;:&quot;rec709&quot;}" data-hf-id="hf-tj4v" id="piste" class="clip" src="assets/social.mp4" data-start="0" data-duration="15" data-media-start="1.0" data-track-index="1" data-has-audio="true" data-volume="1" data-fade-out="1"></video></div>
     <div data-hf-id="hf-xy51" id="couture" class="clip" data-start="0" data-duration="15" data-track-index="2"></div>
-    <div data-hf-id="hf-3vlw" id="lab1" class="lab clip" data-start="0" data-duration="10.5" data-track-index="3"><span data-hf-id="hf-39nt" id="l1">SAGRADA FAMÍLIA <em data-hf-id="hf-famk">↓</em> THE DANCE FLOOR</span></div>
-    <div data-hf-id="hf-ph4d" id="lab2" class="lab clip" data-start="10.5" data-duration="4.5" data-track-index="4"><span data-hf-id="hf-7irq" id="l2">BOOK YOUR SEAT <em data-hf-id="hf-7mao">·</em> LINK IN BIO</span></div>
+    <div id="ban1" class="ban clip" data-start="0" data-duration="10.5" data-track-index="3">
+      <div class="ban-in" id="bi1">
+        <svg class="brush" viewBox="0 0 1200 270" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <filter id="rough1" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.9" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="34"/></filter>
+            <linearGradient id="or1" x1="0" x2="1"><stop offset="0" stop-color="#F2B544" stop-opacity="0"/><stop offset=".18" stop-color="#FFD989"/><stop offset=".82" stop-color="#F2B544"/><stop offset="1" stop-color="#F2B544" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect x="20" y="40" width="1160" height="190" fill="#0B0705" filter="url(#rough1)"/>
+          <rect x="0" y="44" width="1200" height="4" fill="url(#or1)" opacity=".9"/>
+          <rect x="0" y="222" width="1200" height="4" fill="url(#or1)" opacity=".9"/>
+          <path id="sw1" d="M 300 214 Q 640 196 1000 206" fill="none" stroke="#F2B544" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <div class="glow g1"></div><div class="glow g2"></div>
+        <div class="ban-txt">
+          <svg class="pin" id="pin1" viewBox="0 0 82 112" aria-hidden="true"><defs><linearGradient id="pg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A6"/><stop offset=".5" stop-color="#F2B544"/><stop offset="1" stop-color="#B57A14"/></linearGradient></defs><path d="M41 110 C 30 90, 4 64, 4 40 A 37 37 0 0 1 78 40 C 78 64, 52 90, 41 110 Z" fill="url(#pg1)"/><circle cx="41" cy="40" r="15" fill="#0B0705"/></svg>
+          <div class="lines"><div class="a" id="la1">FROM <span class="gold">SAGRADA FAMÍLIA</span></div><div class="b" id="lb1">TO THE DANCE FLOOR<span class="emo">🔥</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div id="ban2" class="ban clip" data-start="10.5" data-duration="4.5" data-track-index="4">
+      <div class="ban-in" id="bi2">
+        <svg class="brush" viewBox="0 0 1200 270" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <filter id="rough2" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.9" numOctaves="3" seed="6"/><feDisplacementMap in="SourceGraphic" scale="34"/></filter>
+            <linearGradient id="or2" x1="0" x2="1"><stop offset="0" stop-color="#F2B544" stop-opacity="0"/><stop offset=".18" stop-color="#FFD989"/><stop offset=".82" stop-color="#F2B544"/><stop offset="1" stop-color="#F2B544" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect x="20" y="40" width="1160" height="190" fill="#0B0705" filter="url(#rough2)"/>
+          <rect x="0" y="44" width="1200" height="4" fill="url(#or2)" opacity=".9"/>
+          <rect x="0" y="222" width="1200" height="4" fill="url(#or2)" opacity=".9"/>
+          <path id="sw2" d="M 300 214 Q 640 196 1000 206" fill="none" stroke="#F2B544" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <div class="glow g1"></div><div class="glow g2"></div>
+        <div class="ban-txt">
+          <svg class="pin" id="pin2" viewBox="0 0 82 112" aria-hidden="true"><defs><linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7A6"/><stop offset=".5" stop-color="#F2B544"/><stop offset="1" stop-color="#B57A14"/></linearGradient></defs><path d="M41 110 C 30 90, 4 64, 4 40 A 37 37 0 0 1 78 40 C 78 64, 52 90, 41 110 Z" fill="url(#pg2)"/><circle cx="41" cy="40" r="15" fill="#0B0705"/></svg>
+          <div class="lines"><div class="a" id="la2"><span class="gold">BOOK YOUR SEAT</span></div><div class="b" id="lb2">LINK IN BIO<span class="emo">🎟️</span></div></div>
+        </div>
+      </div>
+    </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#photo", { scale: 1.0 }, { scale: 1.04, duration: 15, ease: "none" }, 0);
-    tl.fromTo("#l1", { scale: .92 }, { scale: 1, duration: .4, ease: "back.out(1.6)" }, 0);
-    tl.to("#l1", { opacity: 0, filter: "blur(8px)", duration: .2 }, 10.3);
-    tl.fromTo("#l2", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.6)" }, 10.5);
+    const inBan = (i, t) => {
+      tl.fromTo("#bi" + i, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: .45, ease: "expo.out" }, t);
+      tl.fromTo("#pin" + i, { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: .45, ease: "bounce.out" }, t + .2);
+      tl.fromTo("#la" + i, { opacity: 0, x: -40, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: .3, ease: "power3.out" }, t + .25);
+      tl.fromTo("#lb" + i, { opacity: 0, x: -40, filter: "blur(10px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: .3, ease: "power3.out" }, t + .38);
+      tl.fromTo("#sw" + i, { strokeDasharray: 720, strokeDashoffset: 720 }, { strokeDashoffset: 0, duration: .5, ease: "power2.out" }, t + .5);
+    };
+    inBan(1, 0.05);
+    tl.to("#bi1", { clipPath: "inset(0 0 0 100%)", duration: .3, ease: "power3.in" }, 10.2);
+    inBan(2, 10.5);
     window.__timelines = window.__timelines || {};
     window.__timelines["main"] = tl;
     tl.seek(0);
