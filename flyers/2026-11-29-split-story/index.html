@@ -12,9 +12,9 @@
   html, body { width: 1080px; height: 1920px; overflow: hidden; background: #140A08; }
   #root { position: absolute; inset: 0; overflow: hidden; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; }
   #haut { position: absolute; left: 0; top: 0; width: 1080px; height: 860px; overflow: hidden; }
-  #haut img { position: absolute; left: -34px; top: 0; width: 1148px; height: 860px; object-fit: cover; }
+  #haut img { position: absolute; left: -198px; top: -288px; width: 1546px; height: 1159px; object-fit: cover; }
   #bas { position: absolute; left: 0; top: 860px; width: 1080px; height: 1060px; overflow: hidden; }
-  #bas video { position: absolute; left: 0; top: -430px; width: 1080px; height: 1920px; object-fit: cover; }
+  #bas video { position: absolute; left: 0; top: -840px; width: 1080px; height: 1920px; object-fit: cover; }
   #couture { position: absolute; left: 0; right: 0; top: 856px; height: 8px; background: #140A08; }
   .lab { position: absolute; left: 0; right: 0; top: 820px; display: flex; justify-content: center; }
   .lab span { display: inline-flex; align-items: center; gap: 14px; font-family: "Anton", sans-serif; font-size: 44px; letter-spacing: 2px; color: #140A08; background: #F2B544; padding: 12px 30px; border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
@@ -31,7 +31,7 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#photo", { scale: 1.0 }, { scale: 1.08, duration: 15, ease: "none" }, 0);
+    tl.fromTo("#photo", { scale: 1.0 }, { scale: 1.04, duration: 15, ease: "none" }, 0);
     tl.fromTo("#l1", { scale: .92 }, { scale: 1, duration: .4, ease: "back.out(1.6)" }, 0);
     tl.to("#l1", { opacity: 0, filter: "blur(8px)", duration: .2 }, 10.3);
     tl.fromTo("#l2", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(1.6)" }, 10.5);
