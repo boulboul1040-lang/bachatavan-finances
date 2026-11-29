@@ -2,3 +2,6 @@ assets/*.mp4
 .hyperframes/
 renders/
 *-hq.mp4
+.*-hf-transaction-*/
+.*.hf-transaction-*/
+work-*/
